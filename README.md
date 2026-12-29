@@ -13,5 +13,5 @@ Run these commands from the repository root:
 ```sh
 go run .
 go test ./...
-go build ./...
+go build -o /tmp/go-go .
 ```
